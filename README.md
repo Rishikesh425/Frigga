@@ -194,8 +194,8 @@ Job-Portal-Tracker/
 
 ### Step 1 — Clone the Repository
 ```bash
-git clone https://github.com/Rishikesh425/Fregga.git
-cd Fregga
+git clone https://github.com/Rishikesh425/Frigga.git
+cd Frigga
 ```
 
 ### Step 2 — Backend Setup
