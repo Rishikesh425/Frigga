@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "pptxgenjs": "^4.0.1",
+    "react-is": "^19.2.7",
+    "recharts": "^3.9.2"
+  }
+}
